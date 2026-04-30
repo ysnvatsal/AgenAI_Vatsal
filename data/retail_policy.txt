@@ -1,0 +1,11 @@
+Inventory Replenishment Policy:
+Stores must review inventory levels daily. Items below safety stock should be flagged for replenishment.
+
+Vendor Compliance Policy:
+Vendors with more than three late deliveries in a month must be reviewed by the supply chain team.
+
+Customer Refund Policy:
+Refunds require proof of purchase unless approved by store management.
+
+Promotion Policy:
+Promotional pricing must be validated before launch to avoid pricing mismatch across channels.
